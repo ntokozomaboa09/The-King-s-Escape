@@ -1,0 +1,1 @@
+Covered: 20 km, Elapsed: 2 h, Current Speed: 10.00 km/h, Required Speed: 10.00 km/h
